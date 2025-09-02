@@ -129,6 +129,7 @@ These are rough ranges—your specific device, existing data, and choice of pred
 - [ ] Pre-submission feedback addressed or received
 - [ ] Labeling, IFU, and promotional claims aligned with evidence
 - [ ] Post-market and PMS plan drafted
+- [ ] new checklist.
 
 ---
 
