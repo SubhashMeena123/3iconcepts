@@ -116,7 +116,7 @@ These are rough ranges—your specific device, existing data, and choice of pred
 ## Quick resources (official starting points)
 - FDA device classification search and guidance pages (search "FDA device classification" online).
 - FDA 510(k) and PMA guidance documents.
-- ISO 13485 for QMS, ISO 14971 for risk management, IEC 62304 for medical device software.
+- ISO 13485 for QMS, ISO 14970 for risk management, IEC 62304 for medical device software.
 
 ---
 
